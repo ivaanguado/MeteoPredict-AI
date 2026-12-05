@@ -1,0 +1,30 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# Data
+data/raw/*
+data/processed/*
+
+# Trained models
+models/*
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db
