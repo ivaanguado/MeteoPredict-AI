@@ -1,0 +1,140 @@
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.app-header {
+    margin-bottom: 1.8rem;
+}
+
+.app-title {
+    font-size: 2.4rem;
+    font-weight: 750;
+    letter-spacing: -1.5px;
+    color: #F1F5F9;
+    margin: 0;
+}
+
+.app-accent {
+    color: #38BDF8;
+}
+
+.app-subtitle {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    color: #94A3B8;
+    margin-top: 5px;
+}
+
+div[data-testid="stMetric"] {
+    background: #111E30;
+    border: 1px solid #22354D;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+div[data-testid="stMetricValue"] {
+    font-weight: 650;
+}
+
+section[data-testid="stSidebar"] {
+    background: #0D1728;
+    border-right: 1px solid #22354D;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+    min-height: 42px;
+}
+
+.weather-hero {
+    background: linear-gradient(
+        120deg,
+        #142B46,
+        #142037
+    );
+    border: 1px solid #294666;
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+.weather-location {
+    font-size: 1.1rem;
+    color: #BAE6FD;
+    font-weight: 600;
+}
+
+.weather-temperature {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #F8FAFC;
+}
+
+.weather-description {
+    font-size: 0.9rem;
+    color: #94A3B8;
+}
+
+.app-footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #64748B;
+    padding-top: 25px;
+    margin-top: 30px;
+    border-top: 1px solid #22354D;
+}
+
+
+.weather-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.weather-icon {
+    font-size: 5rem;
+    padding-right: 20px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    border-top: 1px solid #294666;
+    padding-top: 22px;
+    margin-top: 22px;
+}
+
+.weather-detail-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #94A3B8;
+    margin-bottom: 8px;
+}
+
+.weather-detail-value {
+    font-size: 1.4rem;
+    font-weight: 650;
+    color: #F1F5F9;
+}
+
+@media (max-width: 700px) {
+    .weather-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .weather-temperature {
+        font-size: 3rem;
+    }
+
+    .weather-icon {
+        font-size: 3rem;
+    }
+}
